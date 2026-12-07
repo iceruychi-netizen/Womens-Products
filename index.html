@@ -1,60 +1,46 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Women's Products</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="khung">
 
-  <section class="shop">
-    <!-- Header: title + category tabs -->
-    <header class="shop-header">
-      <h2 class="shop-title">WOMEN'S PRODUCTS</h2>
-      <nav class="tabs">
-        <a href="#" class="tab" data-filter="all">All</a>
-        <a href="#" class="tab" data-filter="clothings">Clothings</a>
-        <a href="#" class="tab" data-filter="bags">Bags</a>
-        <a href="#" class="tab" data-filter="shoes">Shoes</a>
-        <a href="#" class="tab" data-filter="watches">Watches</a>
-        <a href="#" class="tab" data-filter="googles">Googles</a>
-      </nav>
-    </header>
+    <div class="dau">
+      <h2>WOMEN'S PRODUCTS</h2>
+      <a href="#">All</a>
+      <a href="#">Clothings</a>
+      <a href="#">Bags</a>
+      <a href="#">Shoes</a>
+      <a href="#">Watches</a>
+      <a href="#">Googles</a>
+    </div>
 
-    <div class="shop-body">
-      <!-- Product list -->
-      <div class="products">
-        <div class="product" data-category="bags">
-          <img src="images/women-bag.jpg" alt="Women Bags">
-          <h3 class="product-name">Women Bags</h3>
-          <div class="price">
-            <span class="new-price">€100.00</span>
-            <span class="old-price">€50.00</span>
-          </div>
-          <button class="btn-cart" data-name="Women Bags">ADD TO CART</button>
-        </div>
-
-        <div class="product" data-category="googles">
-          <img src="images/sunglasses.jpg" alt="Google">
-          <h3 class="product-name">Google</h3>
-          <div class="price">
-            <span class="new-price">€25.00</span>
-          </div>
-          <button class="btn-cart" data-name="Google">ADD TO CART</button>
-        </div>
+    <div class="than">
+      <div class="sp">
+        <img src="images/bag.jpg">
+        <p class="ten">Women Bags</p>
+        <b>€100.00</b><br>
+        <b><s>€50.00</s></b>
+        <button onclick="mua()">ADD TO CART</button>
       </div>
 
-      <!-- Banner -->
+      <div class="sp">
+        <img src="images/glasses.jpg">
+        <p class="ten">Google</p>
+        <b>€25.00</b><br><br>
+        <button onclick="mua()">ADD TO CART</button>
+      </div>
+
       <div class="banner">
-        <div class="banner-content">
-          <h1>FOR WOMEN</h1>
-          <a href="#" class="btn-view">VIEW ALL</a>
-        </div>
+        <h1>FOR WOMEN</h1>
+        <a href="#">VIEW ALL</a>
       </div>
     </div>
-  </section>
 
+  </div>
   <script src="script.js"></script>
 </body>
 </html>
